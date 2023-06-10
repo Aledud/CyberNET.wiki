@@ -1,0 +1,1 @@
+![](https://github.com/Aledud/CyberNET/blob/main/miniPC.jpg)
